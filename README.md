@@ -1,4 +1,4 @@
-In the spirit o reproducible Science, this repository contains codes (generally Python notebooks) that allows the user to reproduce plots or results of several of my Cosmology articles
+In the spirit of reproducible Science, this repository contains codes (generally Python notebooks) that allows the user to reproduce plots or results of several of my Cosmology articles
 
 It is organised in folders, each corresponding to an article:
 * Braiding/ to reproduce "Braiding covariance, in-survey covariance, and their impact on next-gen galaxy surveys" https://arxiv.org/abs/1909.00791
